@@ -1,0 +1,20 @@
+2026-10-17 03:06:50,321 [INFO] CrowdScheduleBot: Структура базы данных успешно инициализирована.
+2026-10-17 03:06:50,324 [INFO] CrowdScheduleBot: [AUDIT] SYSTEM | INIT_DB | База данных заполнена учебным расписанием по умолчанию
+2026-10-17 03:06:50,328 [INFO] CrowdScheduleBot: Тестовое расписание успешно загружено в БД.
+2026-10-17 03:06:50,329 [INFO] CrowdScheduleBot: Запуск полинга Telegram-бота CrowdSchedule...
+2026-10-17 03:07:20,227 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | COMMAND_START | Запуск бота пользователем chat_id=777803426
+2026-10-17 03:12:20,697 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | COMMAND_START | Запуск бота пользователем chat_id=777803426
+2026-10-17 03:12:37,360 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | VOTE_ACCEPTED | Пара ID=1 (Структуры и алгоритмы обработки данных), Голос 1/3, Причина: 🤒 Преподаватель заболел / в командировке
+2026-10-17 03:12:42,592 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | VOTE_REVOKED | Отозван собственный голос по паре ID=1
+2026-10-17 03:13:03,199 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | DEMO_RESET | Полный сброс всех голосов и статусов вето
+2026-10-17 15:42:54,338 [INFO] CrowdScheduleBot: Структура базы данных успешно инициализирована.
+2026-10-17 15:42:54,340 [INFO] CrowdScheduleBot: Запуск полинга Telegram-бота CrowdSchedule...
+2026-10-17 15:42:56,028 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | COMMAND_START | Запуск бота пользователем chat_id=777803426
+2026-10-17 15:43:05,179 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | COMMAND_START | Запуск бота пользователем chat_id=777803426
+2026-12-18 16:22:48,474 [INFO] CrowdScheduleBot: Структура базы данных успешно инициализирована.
+2026-12-18 16:22:48,477 [INFO] CrowdScheduleBot: Запуск полинга Telegram-бота CrowdSchedule...
+2026-12-18 16:23:21,376 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | COMMAND_START | Запуск бота пользователем chat_id=777803426
+2026-12-18 16:25:14,117 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | COMMAND_START | Запуск бота пользователем chat_id=777803426
+2026-12-18 16:25:16,767 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | COMMAND_START | Запуск бота пользователем chat_id=777803426
+2026-12-18 16:31:22,429 [ERROR] TeleBot: Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8835188753:***********************************/getUpdates?offset=646174796&timeout=20 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2026-12-18 16:33:38,329 [INFO] CrowdScheduleBot: [AUDIT] Студент 1 (Иванов И.) | COMMAND_START | Запуск бота пользователем chat_id=1186615919
